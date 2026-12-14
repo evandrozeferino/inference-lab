@@ -1,4 +1,6 @@
-# ez-sandbox
+# inference-lab
+
+Formerly `ez-sandbox` (renamed 14 Dec 2026; old links redirect). Version labels below keep the original "sandbox v0.x" names.
 
 A single-GPU inference lab, rebuilt from scratch each session and versioned here.
 One capability is added per session, v0.1 to v0.8, and each is tagged.
@@ -33,6 +35,8 @@ w1-baseline/
   v1-handrun-2026-09-21/
     baseline-record.md        the hand-run record: baseline, derived costs, peaks, findings
     pod-config.md             exact pod and load generator configuration
+    w1_capture.sh             the hand run's capture helper (inventory, delta, watch, final)
+    w1_replay.sh              scripted replay of the hand run's configuration
     env.txt                   vLLM version, GPU, driver
     metric-inventory.txt      the 66 vllm: metric names this version exports
     first-generation-counters.txt
