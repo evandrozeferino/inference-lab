@@ -1,0 +1,101 @@
+utc_time,cloud,gpu,price_per_hr,status
+2026-11-09T21:11Z,secure,A100 SXM 80GB,1.79,out
+2026-11-09T21:11Z,secure,A100 PCIe,1.79,out
+2026-11-09T21:11Z,secure,H100 SXM,3.99,available
+2026-11-09T21:13Z,secure,A100 SXM 80GB,1.79,available
+2026-11-09T21:13Z,secure,A100 PCIe,1.79,out
+2026-11-09T21:13Z,secure,H100 SXM,3.99,available
+2026-11-09T21:13Z,community,A100 SXM 80GB,1.39,out
+2026-11-09T21:13Z,community,A100 PCIe,1.19,out
+2026-11-09T21:13Z,community,H100 SXM,2.69,out
+2026-11-09T22:14Z,secure,A100 SXM 80GB,1.79,available
+2026-11-09T22:14Z,secure,A100 PCIe,1.79,out
+2026-11-09T22:14Z,secure,H100 SXM,3.99,out
+2026-11-09T22:14Z,community,A100 SXM 80GB,1.39,out
+2026-11-09T22:14Z,community,A100 PCIe,1.19,out
+2026-11-09T22:14Z,community,H100 SXM,2.69,out
+2026-11-10T00:14Z,secure,A100 SXM 80GB,1.79,out
+2026-11-10T00:14Z,secure,A100 PCIe,1.79,out
+2026-11-10T00:14Z,secure,H100 SXM,3.99,available
+2026-11-10T00:14Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T00:14Z,community,A100 PCIe,1.19,out
+2026-11-10T00:14Z,community,H100 SXM,2.69,out
+2026-11-10T01:14Z,secure,A100 SXM 80GB,1.79,out
+2026-11-10T01:14Z,secure,A100 PCIe,1.79,available
+2026-11-10T01:14Z,secure,H100 SXM,3.99,available
+2026-11-10T01:14Z,community,A100 SXM 80GB,1.39,available
+2026-11-10T01:14Z,community,A100 PCIe,1.19,out
+2026-11-10T01:14Z,community,H100 SXM,2.69,out
+2026-11-10T03:13Z,secure,A100 SXM 80GB,,missing
+2026-11-10T03:13Z,secure,A100 PCIe,1.79,available
+2026-11-10T03:13Z,secure,H100 SXM,3.99,out
+2026-11-10T03:13Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T03:13Z,community,A100 PCIe,1.19,out
+2026-11-10T03:13Z,community,H100 SXM,2.69,out
+2026-11-10T05:13Z,secure,A100 SXM 80GB,,missing
+2026-11-10T05:13Z,secure,A100 PCIe,1.79,out
+2026-11-10T05:13Z,secure,H100 SXM,3.99,available
+2026-11-10T05:13Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T05:13Z,community,A100 PCIe,1.19,out
+2026-11-10T05:13Z,community,H100 SXM,2.69,out
+2026-11-10T06:17Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T06:17Z,secure,A100 PCIe,1.79,out
+2026-11-10T06:17Z,secure,H100 SXM,3.99,available
+2026-11-10T06:17Z,community,A100 SXM 80GB,1.39,available
+2026-11-10T06:17Z,community,A100 PCIe,1.19,out
+2026-11-10T06:17Z,community,H100 SXM,2.69,out
+2026-11-10T02:11Z,secure,A100 SXM 80GB,1.79,out
+2026-11-10T02:11Z,secure,A100 PCIe,1.79,out
+2026-11-10T02:11Z,secure,H100 SXM,3.99,available
+2026-11-10T02:11Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T02:11Z,community,A100 PCIe,1.19,available
+2026-11-10T02:11Z,community,H100 SXM,2.69,out
+2026-11-10T07:22Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T07:22Z,secure,A100 PCIe,1.79,out
+2026-11-10T07:22Z,secure,H100 SXM,3.99,available
+2026-11-10T07:22Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T07:22Z,community,A100 PCIe,1.19,out
+2026-11-10T07:22Z,community,H100 SXM,2.69,out
+2026-11-09T23:11Z,secure,all,,not-logged
+2026-11-09T23:11Z,community,all,,not-logged
+2026-11-10T04:11Z,secure,all,,not-logged
+2026-11-10T04:11Z,community,all,,not-logged
+2026-11-10T08:15Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T08:15Z,secure,A100 PCIe,1.79,available
+2026-11-10T08:15Z,secure,H100 SXM,3.99,available
+2026-11-10T08:15Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T08:15Z,community,A100 PCIe,1.19,out
+2026-11-10T08:15Z,community,H100 SXM,2.69,out
+2026-11-10T09:13Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T09:13Z,secure,A100 PCIe,1.79,out
+2026-11-10T09:13Z,secure,H100 SXM,3.99,available
+2026-11-10T09:13Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T09:13Z,community,A100 PCIe,1.19,out
+2026-11-10T09:13Z,community,H100 SXM,2.69,out
+2026-11-10T10:13Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T10:13Z,secure,A100 PCIe,1.79,out
+2026-11-10T10:13Z,secure,H100 SXM,3.99,out
+2026-11-10T10:13Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T10:13Z,community,A100 PCIe,1.19,out
+2026-11-10T10:13Z,community,H100 SXM,2.69,out
+2026-11-10T11:15Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T11:15Z,secure,A100 PCIe,1.79,out
+2026-11-10T11:15Z,secure,H100 SXM,3.99,available
+2026-11-10T11:15Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T11:15Z,community,A100 PCIe,1.19,out
+2026-11-10T11:15Z,community,H100 SXM,2.69,out
+2026-11-10T12:18Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T12:18Z,secure,A100 PCIe,1.79,out
+2026-11-10T12:18Z,secure,H100 SXM,3.99,available
+2026-11-10T12:18Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T12:18Z,community,A100 PCIe,1.19,out
+2026-11-10T12:18Z,community,H100 SXM,2.69,out
+2026-11-10T13:20Z,secure,A100 SXM 80GB,1.79,available
+2026-11-10T13:20Z,secure,A100 PCIe,1.79,available
+2026-11-10T13:20Z,secure,H100 SXM,3.99,available
+2026-11-10T13:20Z,community,A100 SXM 80GB,1.39,out
+2026-11-10T13:20Z,community,A100 PCIe,1.19,out
+2026-11-10T13:20Z,community,H100 SXM,2.69,out
+2026-11-11T00:19Z,secure,A100 SXM 80GB,1.79,available
+2026-11-11T00:19Z,secure,A100 PCIe,1.79,available
+2026-11-11T00:19Z,secure,H100 SXM,3.99,available
